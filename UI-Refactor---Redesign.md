@@ -14,9 +14,11 @@ Here's a list of things that are being considered:
  * Favorite regions to show in the region menu
 
 ## Menus
-* Intel
+* Intel Alerts
  * Scan Intel
  * Audible Alerts
+ * Activated Sound Alarm
+   * Disabled, 0 Jumps, 1 Jumps, 2 Jumps, 3 Jumps
 * Region menu enumerates users chose favorite regions with an additional item for the previous region visited
  * Choose Regions... item with picker with all regions as selectable options (a checklist)
  * Auto update region on jump (select toon to follow)
