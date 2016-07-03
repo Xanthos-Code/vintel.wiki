@@ -3,23 +3,23 @@ The goal is to simplify, consolidate and remove friction on the various settings
 Here's a list of things that are being considered:
 
 ## Settings Dialog
-Provides tabs for various focus areas.
-Consolidate many of the menu items within this dialog.
- Kos Menu items
- Chat menu items
- Sound setup
- Tray icon menu items
- Jumpbridge data
- Favorite regions to show in the region menu
+* Provides tabs for various focus areas.
+* Consolidate many of the menu items within this dialog.
+ * Kos Menu items
+ * Chat menu items
+ * Sound setup
+ * Tray icon menu items
+ * Jumpbridge data
+ * Favorite regions to show in the region menu
 
 ## Menus
-Region menu enumerates users chose favorite regions with an additional item for the previous region visited
- Choose Regions... item with picker with all regions as selectable options (a checklist)
-Window menu
- Always on top
- Frameless Window
- Transparency
+* Region menu enumerates users chose favorite regions with an additional item for the previous region visited
+ *  Choose Regions... item with picker with all regions as selectable options (a checklist)
+* Window menu
+ * Always on top
+ * Frameless Window
+ * Transparency
 
 ## System Info Window
-A single panel within the main window (adjacent to the intel chat panel: above / below)
-Left clicking a system displays the system info panel containing the following:
+* A single panel within the main window (adjacent to the intel chat panel: above / below)
+* Left clicking a system displays the system info panel containing the following:
