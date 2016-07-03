@@ -23,6 +23,9 @@ Here's a list of things that are being considered:
  * Always on top
  * Frameless Window
  * Transparency
+* Pilots
+ * Enumerate your characters
+  * Cascading menu item to mute / unmute alerts for each toon
 
 ## System Info Window
 * A single panel within the main window (adjacent to the intel chat panel: above / below)
