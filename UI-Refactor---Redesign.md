@@ -7,12 +7,16 @@ Here's a list of things that are being considered:
 * Consolidate many of the menu items within this dialog.
  * Kos Menu items
  * Chat menu items
- * Sound setup
+ * Sound setup (with a sound picker allows tying a user selectable sound file with an event).
  * Tray icon menu items
  * Jumpbridge data
+ * Regular expression triggers
  * Favorite regions to show in the region menu
 
 ## Menus
+* Intel
+ * Scan Intel
+ * Audible Alerts
 * Region menu enumerates users chose favorite regions with an additional item for the previous region visited
  *  Choose Regions... item with picker with all regions as selectable options (a checklist)
 * Window menu
