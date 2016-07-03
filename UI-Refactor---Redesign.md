@@ -36,3 +36,7 @@ Here's a list of things that are being considered:
  * Intel mentions
  * jump bridge with planet / moon and owner
 * Set / unset character location in this system
+
+## Active Systems Window (statistics)
+* Lists all systems in the region in rank order according to user selectable statistics:
+ * Kills, pod kills jumps, faction kills
