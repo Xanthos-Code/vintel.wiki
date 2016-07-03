@@ -1,1 +1,1 @@
-Welcome to the vintel wiki!
+Welcome to the vintel wiki! We use this wiki to collaborate on design. Once we have written down and agreed to what is here, we create a milestone and tickets for the effort.
