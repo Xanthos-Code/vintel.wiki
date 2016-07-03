@@ -18,7 +18,9 @@ Here's a list of things that are being considered:
  * Scan Intel
  * Audible Alerts
 * Region menu enumerates users chose favorite regions with an additional item for the previous region visited
- *  Choose Regions... item with picker with all regions as selectable options (a checklist)
+ * Choose Regions... item with picker with all regions as selectable options (a checklist)
+ * Auto update region on jump (select toon to follow)
+ * Auto center current system (select toon to follow)
 * Window menu
  * Always on top
  * Frameless Window
