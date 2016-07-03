@@ -38,5 +38,6 @@ Here's a list of things that are being considered:
 * Set / unset character location in this system
 
 ## Active Systems Window (statistics)
-* Lists all systems in the region in rank order according to user selectable statistics:
- * Kills, pod kills jumps, faction kills
+* System list that can be sorted by the following keys: jumps, faction kills, ship kills, pod kills, name, mentions in intel channels.
+* Associated marking on the map to show increased activity
+* Alarms when system activity changes by a user settable percentage.
