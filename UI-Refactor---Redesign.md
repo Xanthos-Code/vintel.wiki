@@ -23,3 +23,8 @@ Here's a list of things that are being considered:
 ## System Info Window
 * A single panel within the main window (adjacent to the intel chat panel: above / below)
 * Left clicking a system displays the system info panel containing the following:
+ * Your chars there
+ * System stats (kills, jumps, faction, pods)
+ * Vintel state and timer same info seen within the system ellipse on the map
+ * Intel mentions
+ * jump bridge with planet / moon and owner 
