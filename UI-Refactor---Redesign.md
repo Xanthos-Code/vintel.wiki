@@ -34,4 +34,5 @@ Here's a list of things that are being considered:
  * System stats (kills, jumps, faction, pods)
  * Vintel state and timer same info seen within the system ellipse on the map
  * Intel mentions
- * jump bridge with planet / moon and owner 
+ * jump bridge with planet / moon and owner
+* Set / unset character location in this system
