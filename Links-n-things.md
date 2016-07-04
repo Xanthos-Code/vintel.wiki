@@ -1,1 +1,1 @@
-[Great link on using virtualenv to run python 2 and python 3 side-by-side](http://joebergantine.com/blog/2015/apr/30/installing-python-2-and-python-3-alongside-each-ot/)
+* [Great link on using virtualenv to run python 2 and python 3 side-by-side](http://joebergantine.com/blog/2015/apr/30/installing-python-2-and-python-3-alongside-each-ot/)
